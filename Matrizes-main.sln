@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Matrizes-main", "Matrizes-main", "{61A178C6-F6EE-6C5C-30FA-EE9E0AC18E3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ListaMatriz", "Matrizes-main\ListaMatriz\ListaMatriz.csproj", "{AB556634-F09F-599A-0323-8FD2BF3C6991}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB556634-F09F-599A-0323-8FD2BF3C6991}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB556634-F09F-599A-0323-8FD2BF3C6991}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB556634-F09F-599A-0323-8FD2BF3C6991}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB556634-F09F-599A-0323-8FD2BF3C6991}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AB556634-F09F-599A-0323-8FD2BF3C6991} = {61A178C6-F6EE-6C5C-30FA-EE9E0AC18E3B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3ECAB7B1-6757-4A5D-A210-AFC328721EDB}
+	EndGlobalSection
+EndGlobal
